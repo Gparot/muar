@@ -90,13 +90,11 @@ Ultrasonidos ─► detección de imprevistos ──┴──► control reactiv
    ```
 3. Para cambiar la misión, editar la lista `mision` en `demostrador.m`.
 
-## Equipo
+##Equipo
 
-Proyecto de la asignatura **Guiado y Navegación de Robots** del Máster en Automática y Robótica (ETSII-UPM), curso 2026-27.
+Proyecto en grupo (3 personas) de la asignatura Guiado y Navegación de Robots, Máster en Automática y Robótica (ETSII-UPM), curso 2026-27, junto a Pedro Fernández López y Jon Aingeru Rodríguez.
 
-- **Gonzalo Parot León**: filtro de localización (EKF): modelos cinemático y de observación, validación y recuperación, experimentos con P(0|0), Q y R, teleoperación.
-- **Pedro Fernández López**: calibración de sensores, controlador de puntos y control reactivo.
-- **Jon Aingeru Rodríguez**: entorno, planificación, replanificación e integración del demostrador.
+Mi trabajo abarcó la implementación de los distintos módulos: localización (EKF), planificación, control e integración en el demostrador.
 
 ## Limitaciones y trabajo futuro
 
