@@ -90,7 +90,7 @@ Ultrasonidos ─► detección de imprevistos ──┴──► control reactiv
    ```
 3. Para cambiar la misión, editar la lista `mision` en `demostrador.m`.
 
-##Equipo
+ ## Equipo
 
 Proyecto en grupo (3 personas) de la asignatura Guiado y Navegación de Robots, Máster en Automática y Robótica (ETSII-UPM), curso 2026-27, junto a Pedro Fernández López y Jon Aingeru Rodríguez.
 
