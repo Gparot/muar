@@ -102,5 +102,5 @@ Todos los resultados son de simulación, y el control reactivo se ajustó con un
 
 ## Créditos
 
-- El esqueleto del EKF parte del ejemplo de la asignatura. La búsqueda de caminos es una traducción a MATLAB del código C++ del laberinto de la asignatura.
+- El esqueleto del EKF parte del ejemplo de la asignatura de Guiado y Navegación de Robots. La búsqueda de caminos es una traducción a MATLAB del código C++ del laberinto de la asignatura Matemáticas para Automática y Robótica.
 - Simulador Apolo (ETSIDI, UPM).
