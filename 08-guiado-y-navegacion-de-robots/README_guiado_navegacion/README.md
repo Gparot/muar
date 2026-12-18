@@ -1,4 +1,4 @@
-# 🤖 Robot camarero autónomo — Guiado y Navegación de Robots
+# Robot camarero autónomo — Guiado y Navegación de Robots
 
 Robot móvil diferencial que sirve mesas en un restaurante simulado de 18 × 14 m. Se localiza con un **filtro de Kalman extendido (EKF)**, planifica rutas con **A\*** y reacciona a obstáculos imprevistos con ultrasonidos, ya sea replanificando o rodeándolos.
 
