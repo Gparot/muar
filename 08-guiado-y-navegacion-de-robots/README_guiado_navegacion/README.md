@@ -61,7 +61,7 @@ Ultrasonidos ─► detección de imprevistos ──┴──► control reactiv
 | Anchura | 12 697 | 15,12 |
 | Dijkstra | 13 998 | 15,12 |
 | **A\*** | **643** | **15,12** |
-| Primero el mejor | 151 | 15,71 |
+| Best First | 151 | 15,71 |
 | Profundidad | 4 490 | 248,71 |
 
 ### 3. Control y reacción a imprevistos
